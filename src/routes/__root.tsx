@@ -84,13 +84,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Small-batch, cold-process bar soap made with organic oils and botanical essential oils. Shop our full range of plant-based bars.",
       },
       { name: "author", content: "Wildroot Soap Co." },
-      { property: "og:title", content: "Wildroot Soap Co." },
+      { property: "og:title", content: "Wildroot Soap Co. — Small-batch botanical bar soap" },
       {
         property: "og:description",
-        content: "Small-batch, cold-process botanical bar soap.",
+        content: "Small-batch, cold-process bar soap made with organic oils and botanical essential oils. Shop our full range of plant-based bars.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Wildroot Soap Co. — Small-batch botanical bar soap" },
+      { name: "twitter:description", content: "Small-batch, cold-process bar soap made with organic oils and botanical essential oils. Shop our full range of plant-based bars." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e1097421-2c8d-48af-90cc-cbf40f2fca5e/id-preview-793b56c4--2c442f85-41cc-484f-be36-3fffad3da3b9.lovable.app-1784607070416.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e1097421-2c8d-48af-90cc-cbf40f2fca5e/id-preview-793b56c4--2c442f85-41cc-484f-be36-3fffad3da3b9.lovable.app-1784607070416.png" },
     ],
     links: [
       {
