@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "wix-vibe-headless": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "skillPath": "skills/wix-vibe-headless/SKILL.md",
+      "computedHash": "e37e121d29be7dbca219b472e1ae8f8321f06cb491123e791b0655ea76ada248"
+    }
+  }
+}
