@@ -106,14 +106,16 @@ function Testing() {
               Soap for
               <br />
               soap people.
-              <br />
-              <span className="text-[var(--t-primary)]">And their dogs.</span>
             </h1>
             <p className="mt-6 max-w-md text-base text-[var(--t-muted)]">
               We hand-pour every bar in small batches and log the lot number
               on the label, so you always know exactly which batch you're
               holding. Then we fill the rest of the shop with stuff made by
-              people we actually know.
+              people we actually know — like{" "}
+              <span className="font-semibold text-[var(--t-ink)]">
+                Dog Mom Coffee Co.
+              </span>{" "}
+              right down the shelf.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <a
